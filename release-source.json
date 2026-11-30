@@ -17,7 +17,7 @@
         "contentSHA256": "2d2a9e04f5ae19c2d431d04efc384410ac18d9e0e3cbccb132d7ff79dcfa75ab"
       }
     ],
-    "catalogueSHA256": "b29f6de912054af8541b421bba50c7e31b57401559c369d082fa1407c2a3f8ed"
+    "catalogueSHA256": "3b66d33d99484cbb8abe5188bd891f06b32a171557c8942a95cd020dd41579b2"
   },
   "packages": [
     "sdk",
@@ -81,8 +81,8 @@
     },
     {
       "path": "packages/cli/catalogue.json",
-      "bytes": 95825,
-      "sha256": "b29f6de912054af8541b421bba50c7e31b57401559c369d082fa1407c2a3f8ed"
+      "bytes": 95781,
+      "sha256": "3b66d33d99484cbb8abe5188bd891f06b32a171557c8942a95cd020dd41579b2"
     },
     {
       "path": "packages/cli/cli.cjs",

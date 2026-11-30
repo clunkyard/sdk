@@ -1,15 +1,15 @@
 {
   "v": 1,
-  "release": "v2.1.0-kit.2",
+  "release": "v2.1.0-kit.3",
   "sdkVersion": "2.1.0",
-  "source": "34a6730d4d28bf94e933664c9d629dbd5d4ea6fe",
-  "generatorSource": "34a6730d4d28bf94e933664c9d629dbd5d4ea6fe",
+  "source": "76e3ed9ced827a52ff5de0af39cc4f38707a1ee7",
+  "generatorSource": "76e3ed9ced827a52ff5de0af39cc4f38707a1ee7",
   "engine": {
-    "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-    "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-    "bytes": 6453473,
-    "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-    "expandedBytes": 20899032
+    "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+    "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+    "bytes": 6440799,
+    "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+    "expandedBytes": 20822574
   },
   "npmSDK": {
     "name": "@clunkyard/sdk",
@@ -18,22 +18,22 @@
   },
   "languages": {
     "javascript": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "javascript",
       "portable": true,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-javascript-portable-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-javascript-portable-v2.1.0-kit.2.tar.gz",
-        "bytes": 178163,
-        "sha256": "4b415e29acae7bd9f27828a790f11eb9d737b4392397d1b558fcfd3ed5220620",
+        "file": "clunkyard-sdk-javascript-portable-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-javascript-portable-v2.1.0-kit.3.tar.gz",
+        "bytes": 178164,
+        "sha256": "7d66d6a0939d5298b4cf6e8c881076112f7447afd7399c6d0025c558746576b2",
         "expandedBytes": 1308350
       },
       "rebuildBindings": [],
@@ -42,30 +42,30 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-javascript-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-javascript-v2.1.0-kit.2.tar.gz",
+        "file": "starter-javascript-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-javascript-v2.1.0-kit.3.tar.gz",
         "bytes": 3851,
         "sha256": "8cb37c96834f0fea557c75d2cab60058db124f986a8bb67d130944bfcef4fa82",
         "expandedBytes": 1048576
       }
     },
     "typescript": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "typescript",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-typescript-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-typescript-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 957887,
-        "sha256": "cb27e7ba3156e2c351822eb8d638a8c56db900e717aa720fed37db431b4b26f3",
+        "file": "clunkyard-sdk-typescript-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-typescript-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 957888,
+        "sha256": "eb156f2bb27b6c7e5e5f6e18cdbedcbe65176a9236936a0015841ba03b1f4b64",
         "expandedBytes": 5116158
       },
       "rebuildBindings": [],
@@ -76,44 +76,43 @@
       "requirements": {
         "checks": [
           {
-            "label": "TypeScript 6",
+            "label": "TypeScript 6+",
             "command": "tsc",
             "args": [
               "--version"
             ],
-            "hint": "Install TypeScript 6, for example npm install --global typescript@6.",
+            "hint": "Install TypeScript 7, for example npm install --global typescript@7.",
             "versionPattern": "Version\\s+(\\d+)",
-            "minimum": 6,
-            "outputPattern": "Version 6\\."
+            "minimum": 6
           }
         ]
       },
       "starter": {
-        "file": "starter-typescript-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-typescript-v2.1.0-kit.2.tar.gz",
+        "file": "starter-typescript-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-typescript-v2.1.0-kit.3.tar.gz",
         "bytes": 3830,
         "sha256": "6a9afde725d59a33af89d588a4f3bee5cd8a8e9cc927f0e1b0c9f337507f30c9",
         "expandedBytes": 1048576
       }
     },
     "python": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "python",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-python-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-python-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 801758,
-        "sha256": "0cd578843e530c20d8600197d7cdb6498e91184d36268d598a296432e82a8353",
-        "expandedBytes": 4042762
+        "file": "clunkyard-sdk-python-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-python-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 801731,
+        "sha256": "a1c61b2bd93180954b6f3785ad0495c3980c96d7429e324c3a710995ef910184",
+        "expandedBytes": 4042442
       },
       "rebuildBindings": [],
       "tools": [
@@ -122,19 +121,19 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-python-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-python-v2.1.0-kit.2.tar.gz",
+        "file": "starter-python-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-python-v2.1.0-kit.3.tar.gz",
         "bytes": 4023,
         "sha256": "181d857130f84b4d443440a74dd19606a92164e1ba2c4f78e59dbc62718b5a3a",
         "expandedBytes": 1048576
       },
       "sdkPlatforms": {
         "darwin-arm64": {
-          "file": "clunkyard-sdk-python-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-python-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "bytes": 727632,
-          "sha256": "5121f36891378bafc163fedb50f55c37981ff8d5bfae225819327a4cc4fbbe7a",
-          "expandedBytes": 4552678,
+          "file": "clunkyard-sdk-python-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-python-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "bytes": 727611,
+          "sha256": "bcfa93ce5713213aba33cc3f9ed4ba1799b3ff68f263039bdf76002e9a9c1c1a",
+          "expandedBytes": 4552358,
           "platform": "darwin-arm64",
           "library": "libclunkyard.2.dylib",
           "minimumOS": "11.0",
@@ -143,11 +142,11 @@
           ]
         },
         "win32-x64": {
-          "file": "clunkyard-sdk-python-win32-x64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-python-win32-x64-v2.1.0-kit.2.tar.gz",
-          "bytes": 354741,
-          "sha256": "52726c2fba37aa99a343c4d50f305818735fd78acbfb35d4e7cc6b5ecf84f862",
-          "expandedBytes": 2944118,
+          "file": "clunkyard-sdk-python-win32-x64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-python-win32-x64-v2.1.0-kit.3.tar.gz",
+          "bytes": 354720,
+          "sha256": "6a7414dcafc60b855cb4845f3219497be27f13eaa7fd369bbed330b164b6979a",
+          "expandedBytes": 2943798,
           "platform": "win32-x64",
           "library": "clunkyard.dll",
           "portableBindingInstallers": [
@@ -155,11 +154,11 @@
           ]
         },
         "darwin-x64": {
-          "file": "clunkyard-sdk-python-darwin-x64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-python-darwin-x64-v2.1.0-kit.2.tar.gz",
-          "bytes": 760567,
-          "sha256": "35311750675e7fa45355639919bd5bda19c937db95b04ac8087d1452d0107f17",
-          "expandedBytes": 4676222,
+          "file": "clunkyard-sdk-python-darwin-x64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-python-darwin-x64-v2.1.0-kit.3.tar.gz",
+          "bytes": 760542,
+          "sha256": "c6d0b6e07b96f12f4b031c73240951459a9aca972c4aad65b23e18e6ffedf37d",
+          "expandedBytes": 4675902,
           "platform": "darwin-x64",
           "library": "libclunkyard.2.dylib",
           "minimumOS": "11.0",
@@ -170,22 +169,22 @@
       }
     },
     "c": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "c",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-c-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-c-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 15147947,
-        "sha256": "bd8c439d8f46ff5f8caa3a0d70a8dd5d976db6d80ab4e99fbd7cbc6d1c1853b2",
+        "file": "clunkyard-sdk-c-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-c-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 15148094,
+        "sha256": "f94a97bf91294477257440e0bf30c0b7b719fa3d1bc863d98281da940075c7c8",
         "expandedBytes": 105894922,
         "wasmTarget": "c-wasi"
       },
@@ -201,18 +200,18 @@
         ]
       },
       "starter": {
-        "file": "starter-c-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-c-v2.1.0-kit.2.tar.gz",
+        "file": "starter-c-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-c-v2.1.0-kit.3.tar.gz",
         "bytes": 4144,
         "sha256": "032d0dd62416b7ecb28451600dfdf1e804e2c2e939b6c15b876bdb7c25d9c855",
         "expandedBytes": 1048576
       },
       "sdkPlatforms": {
         "darwin-arm64": {
-          "file": "clunkyard-sdk-c-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-c-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "bytes": 7759417,
-          "sha256": "90533ba170f686514a154063453f886c0daeabff8115f381fd625b2eb738ea67",
+          "file": "clunkyard-sdk-c-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-c-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "bytes": 7759415,
+          "sha256": "be7b8986828a61b07b3860d58e4ac116d94aff93aa4e39857c4fba60d3a98738",
           "expandedBytes": 45833346,
           "platform": "darwin-arm64",
           "library": "libclunkyard.2.dylib",
@@ -222,10 +221,10 @@
           ]
         },
         "win32-x64": {
-          "file": "clunkyard-sdk-c-win32-x64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-c-win32-x64-v2.1.0-kit.2.tar.gz",
+          "file": "clunkyard-sdk-c-win32-x64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-c-win32-x64-v2.1.0-kit.3.tar.gz",
           "bytes": 5578649,
-          "sha256": "dbb493d37e414369b28b35f687a7dcedce31c0e2f705c70137bc01d5e3989456",
+          "sha256": "1cc21d80d64056c6ceecaae5ed97998eb404e049e6d401881ab839bfe7979d53",
           "expandedBytes": 34976398,
           "platform": "win32-x64",
           "library": "clunkyard.dll",
@@ -234,10 +233,10 @@
           ]
         },
         "darwin-x64": {
-          "file": "clunkyard-sdk-c-darwin-x64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-c-darwin-x64-v2.1.0-kit.2.tar.gz",
-          "bytes": 7942215,
-          "sha256": "fe2ef1f335a494d752e9541f67147038132a28ac6be77fd56e9205177d1eb814",
+          "file": "clunkyard-sdk-c-darwin-x64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-c-darwin-x64-v2.1.0-kit.3.tar.gz",
+          "bytes": 7942214,
+          "sha256": "67685807366920b6cd2777bc85a5f25345820fdccfedf47173fe532088d905fe",
           "expandedBytes": 46321690,
           "platform": "darwin-x64",
           "library": "libclunkyard.2.dylib",
@@ -247,10 +246,10 @@
           ]
         },
         "linux-arm64": {
-          "file": "clunkyard-sdk-c-linux-arm64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-c-linux-arm64-v2.1.0-kit.2.tar.gz",
-          "bytes": 3513583,
-          "sha256": "3bd6432d9a90a65936a0e07a9df55ace9bb8aa70d7d8b24c8f6ff4d27741b8df",
+          "file": "clunkyard-sdk-c-linux-arm64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-c-linux-arm64-v2.1.0-kit.3.tar.gz",
+          "bytes": 3513582,
+          "sha256": "011221ba65d4d845c0c58fc7aa029755a9cb039dc9e890b7f1d16a53043191dd",
           "expandedBytes": 35576380,
           "platform": "linux-arm64",
           "library": "libclunkyard.so.2",
@@ -261,22 +260,22 @@
       }
     },
     "cpp": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "cpp",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-cpp-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-cpp-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 15159727,
-        "sha256": "2320a315f4ea417d0ebc47cc2c4127907e4b8671b0d6f416da7a1dd343d8f1a4",
+        "file": "clunkyard-sdk-cpp-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-cpp-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 15159731,
+        "sha256": "07d629962178de7a19f15a32d81232c4b0a9009c9aadf702e27d5c30592dcda9",
         "expandedBytes": 106116862,
         "wasmTarget": "cpp-wasm"
       },
@@ -292,18 +291,18 @@
         ]
       },
       "starter": {
-        "file": "starter-cpp-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-cpp-v2.1.0-kit.2.tar.gz",
+        "file": "starter-cpp-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-cpp-v2.1.0-kit.3.tar.gz",
         "bytes": 3794,
         "sha256": "23fd90b963a919dfb15358d0a1eb6fdd26940fadf4276efb86a408f0239cf191",
         "expandedBytes": 1048576
       },
       "sdkPlatforms": {
         "darwin-arm64": {
-          "file": "clunkyard-sdk-cpp-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-cpp-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "bytes": 7772514,
-          "sha256": "1ba585b5dcdaa4152a6413dfa6565f3696d85a09386281ff8c67fb6b9a74ba17",
+          "file": "clunkyard-sdk-cpp-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-cpp-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "bytes": 7772513,
+          "sha256": "c3e6b73f06e89813a8c5d040f8a9974ecb662f5d8ee3b74cf4d7ca4ef563af22",
           "expandedBytes": 46055286,
           "platform": "darwin-arm64",
           "library": "libclunkyard.2.dylib",
@@ -313,10 +312,10 @@
           ]
         },
         "win32-x64": {
-          "file": "clunkyard-sdk-cpp-win32-x64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-cpp-win32-x64-v2.1.0-kit.2.tar.gz",
-          "bytes": 5588570,
-          "sha256": "bd862cdc32acc00b9c6872ee3ec28de2d8073ab981226c11147c1a79f1a89075",
+          "file": "clunkyard-sdk-cpp-win32-x64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-cpp-win32-x64-v2.1.0-kit.3.tar.gz",
+          "bytes": 5588569,
+          "sha256": "05d769f168e65932a650820568f25c789f177301c0557ada8559bce50881d415",
           "expandedBytes": 35198338,
           "platform": "win32-x64",
           "library": "clunkyard.dll",
@@ -325,10 +324,10 @@
           ]
         },
         "darwin-x64": {
-          "file": "clunkyard-sdk-cpp-darwin-x64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-cpp-darwin-x64-v2.1.0-kit.2.tar.gz",
-          "bytes": 7953334,
-          "sha256": "ada47c878b9845c79cd1532dd750c410321d0269316abddc08f35bbe2df462a9",
+          "file": "clunkyard-sdk-cpp-darwin-x64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-cpp-darwin-x64-v2.1.0-kit.3.tar.gz",
+          "bytes": 7953336,
+          "sha256": "e580fa85570abda7cb2b317694d16853b2f7b945f9b3c81d5a1abeccd7a1a98c",
           "expandedBytes": 46543630,
           "platform": "darwin-x64",
           "library": "libclunkyard.2.dylib",
@@ -338,10 +337,10 @@
           ]
         },
         "linux-arm64": {
-          "file": "clunkyard-sdk-cpp-linux-arm64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-cpp-linux-arm64-v2.1.0-kit.2.tar.gz",
-          "bytes": 3529243,
-          "sha256": "3da78b544f332987aa8176a8d474a002c676f74843992c68dff9e0e65583cd2f",
+          "file": "clunkyard-sdk-cpp-linux-arm64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-cpp-linux-arm64-v2.1.0-kit.3.tar.gz",
+          "bytes": 3529242,
+          "sha256": "5b5e45d4e7b9d3b194ad1b30a19f1fc05b7a757574d490a7620df9e5fa03d974",
           "expandedBytes": 35798320,
           "platform": "linux-arm64",
           "library": "libclunkyard.so.2",
@@ -352,20 +351,20 @@
       }
     },
     "go": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "go",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-go-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-go-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-go-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-go-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 3563725,
         "sha256": "64618f8931177708ff5dafeabc8b04afab8775975999c27170c29533c096bd6b",
         "expandedBytes": 33567358
@@ -378,30 +377,30 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-go-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-go-v2.1.0-kit.2.tar.gz",
+        "file": "starter-go-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-go-v2.1.0-kit.3.tar.gz",
         "bytes": 4019,
         "sha256": "3d3e7e29749310f668664a3a0a4fecca1d8f7d4735e29253cfd0047e9d6a3f93",
         "expandedBytes": 1048576
       }
     },
     "rust": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "rust",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-rust-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-rust-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 15160066,
-        "sha256": "f646697e8575345dbf1b48563b679af28acc0f486425e6055e9742c1b2c248fe",
+        "file": "clunkyard-sdk-rust-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-rust-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 15160004,
+        "sha256": "9b6d1c15631e43439b175f58d5d226d4a3891a0e0a548a875408dd3d9bd8939b",
         "expandedBytes": 106153532,
         "wasmTarget": "rust-wasi"
       },
@@ -421,18 +420,18 @@
         ]
       },
       "starter": {
-        "file": "starter-rust-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-rust-v2.1.0-kit.2.tar.gz",
+        "file": "starter-rust-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-rust-v2.1.0-kit.3.tar.gz",
         "bytes": 4225,
         "sha256": "e4f59f64e42d27805aabda0fe819c5e14b1fb2ba195bed8ca161a15e06fc0805",
         "expandedBytes": 1048576
       },
       "sdkPlatforms": {
         "darwin-arm64": {
-          "file": "clunkyard-sdk-rust-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-rust-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "bytes": 7774132,
-          "sha256": "cae7977e501b8bac69b286bcee518bc72f86310dd21387a5649803ce1e416f71",
+          "file": "clunkyard-sdk-rust-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-rust-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "bytes": 7774140,
+          "sha256": "fadd8adc612d32ab412c521de876643e81e048958c94ee2b77e834834d4fc47d",
           "expandedBytes": 46091956,
           "platform": "darwin-arm64",
           "library": "libclunkyard.2.dylib",
@@ -442,10 +441,10 @@
           ]
         },
         "win32-x64": {
-          "file": "clunkyard-sdk-rust-win32-x64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-rust-win32-x64-v2.1.0-kit.2.tar.gz",
-          "bytes": 5589374,
-          "sha256": "f15039086ae392b2beb22b7e8b13e28d91761f2cbf1feaa930ed0cf1083c1a21",
+          "file": "clunkyard-sdk-rust-win32-x64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-rust-win32-x64-v2.1.0-kit.3.tar.gz",
+          "bytes": 5589371,
+          "sha256": "c64441a68541a5e5620fe042592c9020224735b121f572a0c15184978666bd88",
           "expandedBytes": 35235008,
           "platform": "win32-x64",
           "library": "clunkyard.dll",
@@ -454,10 +453,10 @@
           ]
         },
         "darwin-x64": {
-          "file": "clunkyard-sdk-rust-darwin-x64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-rust-darwin-x64-v2.1.0-kit.2.tar.gz",
-          "bytes": 7953353,
-          "sha256": "ad5d33343eefe338ed19a161e443251c177d89f5a93e61919ea0ce70fdb45628",
+          "file": "clunkyard-sdk-rust-darwin-x64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-rust-darwin-x64-v2.1.0-kit.3.tar.gz",
+          "bytes": 7953352,
+          "sha256": "f4b8655b153812d45ba5b620240cf60375a2c171e05f6ccdf5cd539d9d0498f5",
           "expandedBytes": 46580300,
           "platform": "darwin-x64",
           "library": "libclunkyard.2.dylib",
@@ -469,22 +468,22 @@
       }
     },
     "hew": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "hew",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-hew-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-hew-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 15164289,
-        "sha256": "8e913dd26d54fe5e54a4f988b4c4eac34cfa085380b85e2af1319ae35088f67c",
+        "file": "clunkyard-sdk-hew-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-hew-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 15164138,
+        "sha256": "c1f4175aa9ece838ae88a8a3f7a9698688456f920d48945ca7df5d5af9d95167",
         "expandedBytes": 106355846,
         "wasmTarget": "hew-wasm"
       },
@@ -505,28 +504,28 @@
         ]
       },
       "starter": {
-        "file": "starter-hew-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-hew-v2.1.0-kit.2.tar.gz",
+        "file": "starter-hew-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-hew-v2.1.0-kit.3.tar.gz",
         "bytes": 4371,
         "sha256": "d913df863e98cf6100489f85eec62abdbd16f19514c3c4ea53d535f5ec63b50e",
         "expandedBytes": 1048576
       }
     },
     "elixir": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "elixir",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-elixir-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-elixir-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-elixir-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-elixir-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 801046,
         "sha256": "b15be3ac6cfcb25ad485efd2fe13b10b3d3ddaf309dd9f265386caea8f4e4dc7",
         "expandedBytes": 4047388
@@ -548,28 +547,28 @@
         ]
       },
       "starter": {
-        "file": "starter-elixir-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-elixir-v2.1.0-kit.2.tar.gz",
+        "file": "starter-elixir-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-elixir-v2.1.0-kit.3.tar.gz",
         "bytes": 3809,
         "sha256": "6cca8c6ee5e3aebd932976e8c77897241316a910b14f46b533b9cd51fa8ce903",
         "expandedBytes": 1048576
       }
     },
     "erlang": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "erlang",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-erlang-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-erlang-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-erlang-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-erlang-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 795778,
         "sha256": "e2342499acd2ff442325e6890530b7e83b218a75c7560118e015302383274828",
         "expandedBytes": 3986778
@@ -590,28 +589,28 @@
         ]
       },
       "starter": {
-        "file": "starter-erlang-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-erlang-v2.1.0-kit.2.tar.gz",
+        "file": "starter-erlang-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-erlang-v2.1.0-kit.3.tar.gz",
         "bytes": 4026,
         "sha256": "e1112a69f0c8bfc435ee28c7a8019edcdd6e9f58c40d21fb48f7f9a9a07870b0",
         "expandedBytes": 1048576
       }
     },
     "csharp": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "csharp",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-csharp-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-csharp-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-csharp-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-csharp-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 796223,
         "sha256": "d458b87b55504402a1cf1b53566d71bed39692abaabe58350c7a74a90883ea00",
         "expandedBytes": 4007184
@@ -626,18 +625,18 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-csharp-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-csharp-v2.1.0-kit.2.tar.gz",
+        "file": "starter-csharp-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-csharp-v2.1.0-kit.3.tar.gz",
         "bytes": 3848,
         "sha256": "1bf7733a6b85639aa7d162ce934c5186b5a206e76033dbbc5ea71ecdbd563cf2",
         "expandedBytes": 1048576
       },
       "sdkPlatforms": {
         "darwin-arm64": {
-          "file": "clunkyard-sdk-csharp-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-csharp-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "bytes": 720983,
-          "sha256": "56009f7a41e69a12935f1aefebe3c46cf63b346abac0479862d8b4686be1c7e7",
+          "file": "clunkyard-sdk-csharp-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-csharp-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "bytes": 720982,
+          "sha256": "cb3802491b2571259c4d2a001ff8378e82cb386992710b6e59ea963919571433",
           "expandedBytes": 4517100,
           "platform": "darwin-arm64",
           "library": "libclunkyard.2.dylib",
@@ -647,10 +646,10 @@
           ]
         },
         "win32-x64": {
-          "file": "clunkyard-sdk-csharp-win32-x64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-csharp-win32-x64-v2.1.0-kit.2.tar.gz",
-          "bytes": 348712,
-          "sha256": "00272e2479a45678926a6a7d76cd6a8e37d636d4ffbd32916f465cfee842d9e0",
+          "file": "clunkyard-sdk-csharp-win32-x64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-csharp-win32-x64-v2.1.0-kit.3.tar.gz",
+          "bytes": 348711,
+          "sha256": "2b66789bc76dba1af975c339ba53705b50cf93604681afddaf2ec30674a7d0e4",
           "expandedBytes": 2908540,
           "platform": "win32-x64",
           "library": "clunkyard.dll",
@@ -661,20 +660,20 @@
       }
     },
     "fsharp": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "fsharp",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-fsharp-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-fsharp-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-fsharp-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-fsharp-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 796950,
         "sha256": "5d3460e78fd191e838849d0e6723e0ce820df5945ffaebe627d8c90274ef2639",
         "expandedBytes": 4022820
@@ -690,31 +689,31 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-fsharp-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-fsharp-v2.1.0-kit.2.tar.gz",
+        "file": "starter-fsharp-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-fsharp-v2.1.0-kit.3.tar.gz",
         "bytes": 4088,
         "sha256": "a94c45da2aba8a98de0084835caf65f6de6902b754d094eabcec8ccf3b7d4ac1",
         "expandedBytes": 1048576
       }
     },
     "java": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "java",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-java-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-java-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 808034,
-        "sha256": "5ac1516bcb01c1c052393114ce2031b65f6b52b853743f06156a55959d6412e9",
-        "expandedBytes": 4242354
+        "file": "clunkyard-sdk-java-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-java-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 807965,
+        "sha256": "ffee8d0dab6bf281c5cabd5880356050dd7e748e139531f053901692273489ad",
+        "expandedBytes": 4241894
       },
       "rebuildBindings": [
         "java"
@@ -740,19 +739,19 @@
         ]
       },
       "starter": {
-        "file": "starter-java-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-java-v2.1.0-kit.2.tar.gz",
+        "file": "starter-java-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-java-v2.1.0-kit.3.tar.gz",
         "bytes": 4369,
         "sha256": "b1e3d3c29c603b30db19139de67c6fb25fd971834d5522e9779f610bcd574117",
         "expandedBytes": 1048576
       },
       "sdkPlatforms": {
         "darwin-arm64": {
-          "file": "clunkyard-sdk-java-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-java-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "bytes": 734131,
-          "sha256": "20e5285a737563ee45a19eaabc06fc3756f099a3c8ae41c64705e5cc488721ad",
-          "expandedBytes": 4752270,
+          "file": "clunkyard-sdk-java-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-java-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "bytes": 734062,
+          "sha256": "0f57969d937b4185f2a4d238323e053e53b403fef5612055ba73e5b559e2d30e",
+          "expandedBytes": 4751810,
           "platform": "darwin-arm64",
           "library": "libclunkyard.2.dylib",
           "minimumOS": "11.0"
@@ -760,23 +759,23 @@
       }
     },
     "kotlin": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "kotlin",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-kotlin-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-kotlin-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 808664,
-        "sha256": "7fb96705d409ba2ca2bbbe2441a5b35b8a624b775b2b5111b580127ce4a09d65",
-        "expandedBytes": 4253988
+        "file": "clunkyard-sdk-kotlin-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-kotlin-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 808623,
+        "sha256": "b5f997b7b5ecc66669bca2fd0940de44e15b00f7218acba0d157ccca4bed7665",
+        "expandedBytes": 4253528
       },
       "rebuildBindings": [
         "java",
@@ -804,31 +803,31 @@
         ]
       },
       "starter": {
-        "file": "starter-kotlin-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-kotlin-v2.1.0-kit.2.tar.gz",
+        "file": "starter-kotlin-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-kotlin-v2.1.0-kit.3.tar.gz",
         "bytes": 3823,
         "sha256": "ceb74f7740fccc20dda95b8fc232405b8f8a1ab5edc54bd6b351093ba5dafb14",
         "expandedBytes": 1048576
       }
     },
     "scala": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "scala",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-scala-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-scala-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 808778,
-        "sha256": "f03b2c5336adabe3e03217fcce7c7721b256cf35eee40cd13c0416b2d82232b1",
-        "expandedBytes": 4254104
+        "file": "clunkyard-sdk-scala-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-scala-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 808716,
+        "sha256": "f978bd137f45d9d6d1f66c49946279bf8c29923efecf6186e35e7748ab9719ad",
+        "expandedBytes": 4253644
       },
       "rebuildBindings": [
         "java",
@@ -859,31 +858,31 @@
         ]
       },
       "starter": {
-        "file": "starter-scala-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-scala-v2.1.0-kit.2.tar.gz",
+        "file": "starter-scala-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-scala-v2.1.0-kit.3.tar.gz",
         "bytes": 3853,
         "sha256": "590bc1d0bc075ea036a54f87a8d998a658372068936b9ce4ff2351e23ad4148e",
         "expandedBytes": 1048576
       }
     },
     "clojure": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "clojure",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-clojure-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-clojure-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 809391,
-        "sha256": "39eb62e1418df8700af5ed255cd3be755e25cace4fb549b4a9f7d07f42d0ff48",
-        "expandedBytes": 4254106
+        "file": "clunkyard-sdk-clojure-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-clojure-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 809343,
+        "sha256": "b4a37ea5ff91e6769f71bb93690a597974476eb771def34332971cc213ce65b1",
+        "expandedBytes": 4253646
       },
       "rebuildBindings": [
         "java",
@@ -913,28 +912,28 @@
         ]
       },
       "starter": {
-        "file": "starter-clojure-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-clojure-v2.1.0-kit.2.tar.gz",
+        "file": "starter-clojure-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-clojure-v2.1.0-kit.3.tar.gz",
         "bytes": 3922,
         "sha256": "347793a1965f7530de8b1e41bae07d9576a4dd6f29ec072c37c817f097ba7fb4",
         "expandedBytes": 1048576
       }
     },
     "dart": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "dart",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-dart-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-dart-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-dart-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-dart-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 825137,
         "sha256": "33e8c63ade0ddabcc436d8494dc08a0d289709ee6044d830e96dd99b8ae6d668",
         "expandedBytes": 4481764
@@ -946,28 +945,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-dart-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-dart-v2.1.0-kit.2.tar.gz",
+        "file": "starter-dart-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-dart-v2.1.0-kit.3.tar.gz",
         "bytes": 3574,
         "sha256": "67ae46d0d99b3836d8d1ead80881dce6062570c5aba0bb7c17193283363e07ba",
         "expandedBytes": 1048576
       }
     },
     "swift": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "swift",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-swift-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-swift-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-swift-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-swift-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 3555346,
         "sha256": "efae383da4a4b27f5754b0a1abb3939b38d99ae0f604454b89a98a1d8a76387b",
         "expandedBytes": 33442900
@@ -982,18 +981,18 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-swift-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-swift-v2.1.0-kit.2.tar.gz",
+        "file": "starter-swift-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-swift-v2.1.0-kit.3.tar.gz",
         "bytes": 3740,
         "sha256": "c813fb8a5092ecd44db6772b1c58f4adc29ecbafd89906c5d9c60baae71029e5",
         "expandedBytes": 1048576
       },
       "sdkPlatforms": {
         "darwin-arm64": {
-          "file": "clunkyard-sdk-swift-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-swift-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "bytes": 7772007,
-          "sha256": "653ce17cfa14804a98960bafb91f83d1d847806dee9045b116f3550a819942df",
+          "file": "clunkyard-sdk-swift-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-swift-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "bytes": 7772006,
+          "sha256": "d0525071b53033de939aa25943df9113e5ce95ec66f8bcc9c8426bbb28157ef8",
           "expandedBytes": 46057684,
           "platform": "darwin-arm64",
           "library": "libclunkyard.2.dylib",
@@ -1002,22 +1001,22 @@
       }
     },
     "zig": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "zig",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-zig-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-zig-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 15165059,
-        "sha256": "32f63e2d0cc1d4da0e7ecb3be74c9195fb2cc73030b7894163a610c1d0baea86",
+        "file": "clunkyard-sdk-zig-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-zig-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 15164919,
+        "sha256": "ceefae2056c5ef250ffab732e16df7f197f97b81298d6ee382ba7b3c78f05b4d",
         "expandedBytes": 106270016,
         "wasmTarget": "zig-wasi"
       },
@@ -1034,28 +1033,28 @@
         ]
       },
       "starter": {
-        "file": "starter-zig-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-zig-v2.1.0-kit.2.tar.gz",
+        "file": "starter-zig-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-zig-v2.1.0-kit.3.tar.gz",
         "bytes": 3998,
         "sha256": "f14f7e40301b3ed462319dfe0ea1cccf02ee0001a67895c77f81533be121ecfb",
         "expandedBytes": 1048576
       }
     },
     "haskell": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "haskell",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-haskell-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-haskell-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-haskell-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-haskell-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 3554621,
         "sha256": "2f2b3005033779bd2ab72e8c86cbaa82e96e31a72e9df2b7e624aa6c3ee33f82",
         "expandedBytes": 33365084
@@ -1071,28 +1070,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-haskell-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-haskell-v2.1.0-kit.2.tar.gz",
+        "file": "starter-haskell-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-haskell-v2.1.0-kit.3.tar.gz",
         "bytes": 4641,
         "sha256": "0e3807e6c938bcc7b9ac499a20f388fef5984bd726c0a3639b4e82f601c7dec5",
         "expandedBytes": 1048576
       }
     },
     "ocaml": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "ocaml",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-ocaml-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-ocaml-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-ocaml-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-ocaml-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 797029,
         "sha256": "d07589c51bb406da5f83348d8c4d0abd7eb49e5086f078f8a2577f54f9b3955a",
         "expandedBytes": 4024178
@@ -1109,28 +1108,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-ocaml-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-ocaml-v2.1.0-kit.2.tar.gz",
+        "file": "starter-ocaml-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-ocaml-v2.1.0-kit.3.tar.gz",
         "bytes": 3839,
         "sha256": "bd05464514229d2fd1e31202a96ea75cfb1777ee8acc3745ef3a88429f16cecc",
         "expandedBytes": 1048576
       }
     },
     "common-lisp": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "common-lisp",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-common-lisp-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-common-lisp-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-common-lisp-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-common-lisp-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 811994,
         "sha256": "f13c3e7a870cf5214416d65231b3de9bb1f23b8466874317f1a6a22065141704",
         "expandedBytes": 4293184
@@ -1145,28 +1144,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-common-lisp-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-common-lisp-v2.1.0-kit.2.tar.gz",
+        "file": "starter-common-lisp-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-common-lisp-v2.1.0-kit.3.tar.gz",
         "bytes": 3855,
         "sha256": "658807d9d9941c36e97356cb61b810ce16914cb9bebbca567bae865b435a46e2",
         "expandedBytes": 1048576
       }
     },
     "perl": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "perl",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-perl-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-perl-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-perl-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-perl-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 809903,
         "sha256": "32a0b1e774beff8e3745741adb4ec3abe329f76ef11bde60bc83b3f1e093aede",
         "expandedBytes": 4250920
@@ -1198,28 +1197,28 @@
         ]
       },
       "starter": {
-        "file": "starter-perl-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-perl-v2.1.0-kit.2.tar.gz",
+        "file": "starter-perl-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-perl-v2.1.0-kit.3.tar.gz",
         "bytes": 3898,
         "sha256": "bcadc4280f89248050c964e1a0285df0c35acab0f37b2e2d3d3a5c72291ab92f",
         "expandedBytes": 1048576
       }
     },
     "lua": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "lua",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-lua-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-lua-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-lua-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-lua-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 821714,
         "sha256": "472e7a96c1034a48b6d0113130e2f26ad3b94cc55b22a966374d8c96edb7ad77",
         "expandedBytes": 4433982
@@ -1251,28 +1250,28 @@
         ]
       },
       "starter": {
-        "file": "starter-lua-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-lua-v2.1.0-kit.2.tar.gz",
+        "file": "starter-lua-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-lua-v2.1.0-kit.3.tar.gz",
         "bytes": 3588,
         "sha256": "7383e0a764c070f58b0e83ef910a71d1a8d848144c56e51e5692197f619928e5",
         "expandedBytes": 1048576
       }
     },
     "ruby": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "ruby",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-ruby-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-ruby-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-ruby-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-ruby-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 828400,
         "sha256": "f13a4b711d183e436f249e2ba54664f362d7702825a6d2a7706db323a3a2ff35",
         "expandedBytes": 4456106
@@ -1284,18 +1283,18 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-ruby-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-ruby-v2.1.0-kit.2.tar.gz",
+        "file": "starter-ruby-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-ruby-v2.1.0-kit.3.tar.gz",
         "bytes": 3495,
         "sha256": "5769e0844b13bbdebf8e24f709b74a36221f54eb94c6a402ae2e0258ef0490be",
         "expandedBytes": 1048576
       },
       "sdkPlatforms": {
         "darwin-arm64": {
-          "file": "clunkyard-sdk-ruby-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-ruby-darwin-arm64-v2.1.0-kit.2.tar.gz",
-          "bytes": 753946,
-          "sha256": "8cc1cd515d8e0aed85db5dc1c614911dcae411033f9ededeee0fcee4f82efc59",
+          "file": "clunkyard-sdk-ruby-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-ruby-darwin-arm64-v2.1.0-kit.3.tar.gz",
+          "bytes": 753945,
+          "sha256": "c3f20c985fe62d8f70e7307da7870f3195d9d0624a7f546b6eb3b7da5124c8ae",
           "expandedBytes": 4966022,
           "platform": "darwin-arm64",
           "library": "libclunkyard.2.dylib",
@@ -1304,20 +1303,20 @@
       }
     },
     "julia": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "julia",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-julia-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-julia-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-julia-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-julia-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 831931,
         "sha256": "feba5efa5c4d5ab4994d4a8c3be2ba578f0170698960d0b0fa279cc116309a14",
         "expandedBytes": 4604024
@@ -1329,31 +1328,31 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-julia-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-julia-v2.1.0-kit.2.tar.gz",
+        "file": "starter-julia-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-julia-v2.1.0-kit.3.tar.gz",
         "bytes": 3604,
         "sha256": "ce9bbfa5c487d8c5ca8dd789b5cf7feda52f014d499d1ef6fb58dd1737d63d12",
         "expandedBytes": 1048576
       }
     },
     "r": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "r",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-r-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-r-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 795589,
-        "sha256": "0f6bec047058a06fc059e04108d1294e16755f8cc2b4fb12df42a05c1560ea4e",
-        "expandedBytes": 4005306
+        "file": "clunkyard-sdk-r-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-r-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 795519,
+        "sha256": "e8e358441554a8ce4ae53ac5b5b725e168a9515f62abd887aab120ce34a4cf07",
+        "expandedBytes": 4004860
       },
       "rebuildBindings": [
         "r"
@@ -1371,28 +1370,28 @@
         ]
       },
       "starter": {
-        "file": "starter-r-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-r-v2.1.0-kit.2.tar.gz",
+        "file": "starter-r-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-r-v2.1.0-kit.3.tar.gz",
         "bytes": 3899,
         "sha256": "53afc31000b423cc6f07dd41403c4fb22a5a81d0bf71f1a5720ec30ac38ada71",
         "expandedBytes": 1048576
       }
     },
     "php": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "php",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-php-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-php-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-php-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-php-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 832203,
         "sha256": "ad9b78cd4e98dcca6f4e9afcab39d07ade40ffc28e9b6b16aaba841b86b078e6",
         "expandedBytes": 4523522
@@ -1418,28 +1417,28 @@
         ]
       },
       "starter": {
-        "file": "starter-php-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-php-v2.1.0-kit.2.tar.gz",
+        "file": "starter-php-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-php-v2.1.0-kit.3.tar.gz",
         "bytes": 3875,
         "sha256": "17b1c6e12fba795edbf36cdb549aa69d357d6192c1769f110f5550721f44f88e",
         "expandedBytes": 1048576
       }
     },
     "fortran": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "fortran",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-fortran-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-fortran-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-fortran-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-fortran-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 3554164,
         "sha256": "ddeed41f2b68446be0cd2c1502a5da503f952fc4db34164bc8c73175ce50faf1",
         "expandedBytes": 33422702
@@ -1454,28 +1453,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-fortran-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-fortran-v2.1.0-kit.2.tar.gz",
+        "file": "starter-fortran-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-fortran-v2.1.0-kit.3.tar.gz",
         "bytes": 4503,
         "sha256": "44244f81ada2a6cd0f5d53362918fefbaf5b32a1adafcd89e89799cd7563797d",
         "expandedBytes": 1048576
       }
     },
     "d": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "d",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-d-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-d-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-d-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-d-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 3551732,
         "sha256": "811223e838aaef0900f3000b157c76b10343fb494b3c0f19d293404c9cd8d988",
         "expandedBytes": 33316044
@@ -1491,28 +1490,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-d-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-d-v2.1.0-kit.2.tar.gz",
+        "file": "starter-d-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-d-v2.1.0-kit.3.tar.gz",
         "bytes": 4352,
         "sha256": "7f86fc9eb7ae118301208ea18072c9eca384eae8c6ff5a1b0954b298f3d48c9a",
         "expandedBytes": 1048576
       }
     },
     "ada": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "ada",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-ada-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-ada-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-ada-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-ada-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 3554369,
         "sha256": "29ae60cfdec0adfccfc3c30f8733fbadbd93ebfcec54bad97b9268b90b7a00bc",
         "expandedBytes": 33420038
@@ -1527,28 +1526,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-ada-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-ada-v2.1.0-kit.2.tar.gz",
+        "file": "starter-ada-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-ada-v2.1.0-kit.3.tar.gz",
         "bytes": 4868,
         "sha256": "06ee4dd22dce6b76e020edb175a3f6d3ef1c96b1a0f3961a87421b816274bd52",
         "expandedBytes": 1048576
       }
     },
     "nim": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "nim",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-nim-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-nim-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-nim-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-nim-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 3555846,
         "sha256": "7b50abb0ad14ed71ecc02e6ef9804a8aa90141a796e58c1662e5e71e3cb4dc5f",
         "expandedBytes": 33423118
@@ -1561,28 +1560,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-nim-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-nim-v2.1.0-kit.2.tar.gz",
+        "file": "starter-nim-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-nim-v2.1.0-kit.3.tar.gz",
         "bytes": 4358,
         "sha256": "937befdc149b04b47a519e1cfeb5fc648f296ad35384a66c60cf4779f2fcc61e",
         "expandedBytes": 1048576
       }
     },
     "mercury": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "mercury",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-mercury-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-mercury-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-mercury-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-mercury-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 3556124,
         "sha256": "0c663ef253d91279c42ad7fd9ef672246c6eb158ffe88cf8ba088b1463796533",
         "expandedBytes": 33518334
@@ -1598,28 +1597,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-mercury-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-mercury-v2.1.0-kit.2.tar.gz",
+        "file": "starter-mercury-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-mercury-v2.1.0-kit.3.tar.gz",
         "bytes": 5768,
         "sha256": "5d7b5d0210a39131f3dd8c70c84a042caa09fd11e5dcac366e9800fb11a966a8",
         "expandedBytes": 1048576
       }
     },
     "pascal": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "pascal",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-pascal-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-pascal-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-pascal-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-pascal-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 3580725,
         "sha256": "dc380a4110b7d0cee76c552edec75cc207da613684ab98294ed39a59cc1623e8",
         "expandedBytes": 33617064
@@ -1631,28 +1630,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-pascal-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-pascal-v2.1.0-kit.2.tar.gz",
+        "file": "starter-pascal-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-pascal-v2.1.0-kit.3.tar.gz",
         "bytes": 4532,
         "sha256": "bea79e9c7057c001bc57d79cb3c3d8018ae1c2d229daeb4fce6dcc45510a0b40",
         "expandedBytes": 1048576
       }
     },
     "basic": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "basic",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-basic-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-basic-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-basic-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-basic-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 3554102,
         "sha256": "80ee50a3c96d77690d1b97d72e68c4d67a3bd376373e9f2faba5c3c76b04d111",
         "expandedBytes": 33388976
@@ -1667,31 +1666,31 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-basic-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-basic-v2.1.0-kit.2.tar.gz",
+        "file": "starter-basic-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-basic-v2.1.0-kit.3.tar.gz",
         "bytes": 4588,
         "sha256": "b05b91d50e69b6b8f878752cca70781b61b26abfe66c53087abb7e15813cadc5",
         "expandedBytes": 1048576
       }
     },
     "cobol": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "cobol",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-cobol-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-cobol-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 3557521,
-        "sha256": "acebb79b6f2945bb7e77080e13ba8999909e5612749e59736d460a473a07cd46",
-        "expandedBytes": 33377554
+        "file": "clunkyard-sdk-cobol-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-cobol-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 3557492,
+        "sha256": "3c774de7b27d6283ae2fd893bd5c633b1eeb7b378db09f1eb8d413f245f1109d",
+        "expandedBytes": 33377274
       },
       "rebuildBindings": [
         "cobol"
@@ -1703,28 +1702,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-cobol-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-cobol-v2.1.0-kit.2.tar.gz",
+        "file": "starter-cobol-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-cobol-v2.1.0-kit.3.tar.gz",
         "bytes": 5266,
         "sha256": "cc6b4c700b990312f894d09b1f0ee009bfaa7b03aa1179330c5e9c538bcbf613",
         "expandedBytes": 1048576
       }
     },
     "powershell": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "powershell",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-powershell-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-powershell-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-powershell-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-powershell-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 796967,
         "sha256": "4a5456d65ff9d3fa792100c737d67a69b3065923d5a36ab7206d48ec6308abf5",
         "expandedBytes": 4021564
@@ -1741,28 +1740,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-powershell-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-powershell-v2.1.0-kit.2.tar.gz",
+        "file": "starter-powershell-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-powershell-v2.1.0-kit.3.tar.gz",
         "bytes": 3812,
         "sha256": "867ebbf9caf1e8879504c5b389adbe294b8fcb19941a3cf9971f3b96f77b6733",
         "expandedBytes": 1048576
       }
     },
     "prolog": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "prolog",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-prolog-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-prolog-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-prolog-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-prolog-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 796249,
         "sha256": "48e3a6f0b6c75676e3450d065d33df06589668034691a47e34b8617fa269342f",
         "expandedBytes": 3999478
@@ -1778,28 +1777,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-prolog-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-prolog-v2.1.0-kit.2.tar.gz",
-        "bytes": 4218,
-        "sha256": "fa66ddbf041bff6c1eedb8c80c5e1276bccaf39afa79d792700f33577db3a4bd",
+        "file": "starter-prolog-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-prolog-v2.1.0-kit.3.tar.gz",
+        "bytes": 4161,
+        "sha256": "6068ba7d71c5e5dc3e606ecdd803f3ab3b636731e66c46e9812de26dcc96af34",
         "expandedBytes": 1048576
       }
     },
     "chr": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "chr",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-chr-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-chr-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-chr-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-chr-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 800215,
         "sha256": "935a91827a02356dd00deef661d86898e4584f867674c74741d5955fb21c4e03",
         "expandedBytes": 4042952
@@ -1816,31 +1815,31 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-chr-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-chr-v2.1.0-kit.2.tar.gz",
-        "bytes": 4372,
-        "sha256": "cf1ba605ffbb01399ab9c56faa882a13f0b210a35084d5c3286002726f0a0416",
+        "file": "starter-chr-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-chr-v2.1.0-kit.3.tar.gz",
+        "bytes": 4310,
+        "sha256": "e04ca819b675d1062a22e49cacf424d548f225197571a0ea45b197d832b95a18",
         "expandedBytes": 1048576
       }
     },
     "clips": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "clips",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-clips-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-clips-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 866118,
-        "sha256": "a7c709bd42a046427862b783db6ae5d0249254c33bb27410d6878b936296940e",
-        "expandedBytes": 4860666
+        "file": "clunkyard-sdk-clips-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-clips-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 866086,
+        "sha256": "d4bc842e417e987a2636b67bff8e0d1aa979313d4e45228e107299b46e77dc2b",
+        "expandedBytes": 4860346
       },
       "rebuildBindings": [],
       "tools": [
@@ -1864,31 +1863,31 @@
         ]
       },
       "starter": {
-        "file": "starter-clips-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-clips-v2.1.0-kit.2.tar.gz",
+        "file": "starter-clips-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-clips-v2.1.0-kit.3.tar.gz",
         "bytes": 4621,
         "sha256": "f062eb8c1ec864a5c6e4450a20e82818bc66421b048bad4e73b5fe6636242634",
         "expandedBytes": 1048576
       }
     },
     "minizinc": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "minizinc",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-minizinc-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-minizinc-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 818775,
-        "sha256": "7ed12188901b6c56f3f5843e5d97f1ac80428dc3c8733bb7e7dfebd509b8852b",
-        "expandedBytes": 4188432
+        "file": "clunkyard-sdk-minizinc-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-minizinc-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 818742,
+        "sha256": "1ecd079d5f4fcd1225368ce18120e3f757a11ceefc30370349e5213e1381f4fa",
+        "expandedBytes": 4188112
       },
       "rebuildBindings": [],
       "tools": [
@@ -1903,31 +1902,31 @@
         ]
       },
       "starter": {
-        "file": "starter-minizinc-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-minizinc-v2.1.0-kit.2.tar.gz",
+        "file": "starter-minizinc-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-minizinc-v2.1.0-kit.3.tar.gz",
         "bytes": 5280,
         "sha256": "0c67ada1ef69bf3c603860a79bc52609d88d23b31285e2a609676b5b051c92b1",
         "expandedBytes": 1048576
       }
     },
     "forth": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "forth",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-forth-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-forth-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 878840,
-        "sha256": "bcda3a904076c78844eb0a4f0b7838abb73fdcb3d7ce3923a729e2d23c67b4c4",
-        "expandedBytes": 5033254
+        "file": "clunkyard-sdk-forth-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-forth-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 878810,
+        "sha256": "6e1e729b882d1225ff6a84d1c5fc2f71b0b77b826a5befa59cdd9317b8a8fd6a",
+        "expandedBytes": 5032934
       },
       "rebuildBindings": [],
       "tools": [
@@ -1941,31 +1940,31 @@
         ]
       },
       "starter": {
-        "file": "starter-forth-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-forth-v2.1.0-kit.2.tar.gz",
+        "file": "starter-forth-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-forth-v2.1.0-kit.3.tar.gz",
         "bytes": 4439,
         "sha256": "3d8bf8daea242dbc3fdeb383dc2152d1bb773b0d3c66e9815707e13a8e66abe4",
         "expandedBytes": 1048576
       }
     },
     "apl": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "apl",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-apl-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-apl-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 854366,
-        "sha256": "3f5b6a24d808f4122e6f0435a882a138152d3a2be8c5ace80611ba747e283c4e",
-        "expandedBytes": 4776778
+        "file": "clunkyard-sdk-apl-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-apl-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 854343,
+        "sha256": "addc598796359726c90435860ec22819e0d535cf02c6ea9eca868e75e6ebe96d",
+        "expandedBytes": 4776458
       },
       "rebuildBindings": [],
       "tools": [
@@ -1979,30 +1978,30 @@
         ]
       },
       "starter": {
-        "file": "starter-apl-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-apl-v2.1.0-kit.2.tar.gz",
+        "file": "starter-apl-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-apl-v2.1.0-kit.3.tar.gz",
         "bytes": 3980,
         "sha256": "d0de20e178155a76fc99e2f8ae730fefa30237d5045b6dde0c417cb6355b4235",
         "expandedBytes": 1048576
       }
     },
     "bqn": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "bqn",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-bqn-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-bqn-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 979008,
-        "sha256": "689766a151e061797859f450f9d23c274654770345be78c1be95db9dacbaa068",
+        "file": "clunkyard-sdk-bqn-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-bqn-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 979010,
+        "sha256": "7143b95f93a01499ffc29a809e40e8aee3caa44063b83f6e170857acc41a093c",
         "expandedBytes": 5307816
       },
       "rebuildBindings": [],
@@ -2016,28 +2015,28 @@
         ]
       },
       "starter": {
-        "file": "starter-bqn-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-bqn-v2.1.0-kit.2.tar.gz",
+        "file": "starter-bqn-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-bqn-v2.1.0-kit.3.tar.gz",
         "bytes": 4186,
         "sha256": "f91a107d11dd1723fa79bc287a3ee60dbadee547a89ac97bacba8ece9a95d832",
         "expandedBytes": 1048576
       }
     },
     "shell": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "shell",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-shell-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-shell-linux-x64-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-shell-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-shell-linux-x64-v2.1.0-kit.3.tar.gz",
         "bytes": 88,
         "sha256": "1cfbcdc41cb6079b3157d4057abb8590415f283551d6776d7c30f5815a2aad22",
         "expandedBytes": 1048576
@@ -2050,8 +2049,8 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-shell-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-shell-v2.1.0-kit.2.tar.gz",
+        "file": "starter-shell-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-shell-v2.1.0-kit.3.tar.gz",
         "bytes": 10781,
         "sha256": "81257acad6d00569e78bc1fcacc5fd77837e982b10a8c636ad5e4a94479053f6",
         "expandedBytes": 1048576
@@ -2059,26 +2058,26 @@
     },
     "riscv": {
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "riscv",
       "portable": false,
       "sdk": {
-        "file": "clunkyard-sdk-riscv-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-riscv-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 11440954,
-        "sha256": "28aff8e43164455190205b7f6e8863a4a3d84b3a1fae2db2264808083e2d6fcd",
+        "file": "clunkyard-sdk-riscv-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-riscv-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 11440966,
+        "sha256": "e9e625aa7c7b2bb734215cb808be92d39c4d66dfa76e8fc4434e5e2aae2de867",
         "expandedBytes": 71886652
       },
       "starter": {
-        "file": "starter-riscv-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-riscv-v2.1.0-kit.2.tar.gz",
+        "file": "starter-riscv-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-riscv-v2.1.0-kit.3.tar.gz",
         "bytes": 5948,
         "sha256": "ae4b416c820ea08df927120d8acad05d13687629ace8325695353f1bdb4b2e3c",
         "expandedBytes": 1048576
@@ -2105,22 +2104,22 @@
       }
     },
     "wat": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "wat",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-wat-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-wat-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 11397463,
-        "sha256": "b37fc8702605bd738bc3065e0bc807014615915817a3e6b7bf5f88a53a04083b",
+        "file": "clunkyard-sdk-wat-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-wat-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 11397477,
+        "sha256": "daedeb242fa822e22f094a2b4419235728f51e026b28cd5a35b09e7a4e6e6878",
         "expandedBytes": 71552076
       },
       "rebuildBindings": [],
@@ -2130,30 +2129,30 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-wat-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-wat-v2.1.0-kit.2.tar.gz",
+        "file": "starter-wat-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-wat-v2.1.0-kit.3.tar.gz",
         "bytes": 4907,
         "sha256": "350cd77f900cb3d1edcdce11ff885ebbd12ff712e774c25a008afa9485d92279",
         "expandedBytes": 1048576
       }
     },
     "assemblyscript-wasm": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "assemblyscript-wasm",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-assemblyscript-wasm-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-assemblyscript-wasm-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 11397463,
-        "sha256": "b37fc8702605bd738bc3065e0bc807014615915817a3e6b7bf5f88a53a04083b",
+        "file": "clunkyard-sdk-assemblyscript-wasm-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-assemblyscript-wasm-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 11397477,
+        "sha256": "daedeb242fa822e22f094a2b4419235728f51e026b28cd5a35b09e7a4e6e6878",
         "expandedBytes": 71552076
       },
       "rebuildBindings": [],
@@ -2167,30 +2166,30 @@
         ]
       },
       "starter": {
-        "file": "starter-assemblyscript-wasm-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-assemblyscript-wasm-v2.1.0-kit.2.tar.gz",
+        "file": "starter-assemblyscript-wasm-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-assemblyscript-wasm-v2.1.0-kit.3.tar.gz",
         "bytes": 14957,
         "sha256": "5a80bcc119be530c72d80be9b51f8402df94291fa7047ec2695a48ed71fc1169",
         "expandedBytes": 1048576
       }
     },
     "c-wasm": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "c-wasm",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-c-wasm-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-c-wasm-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 11397463,
-        "sha256": "b37fc8702605bd738bc3065e0bc807014615915817a3e6b7bf5f88a53a04083b",
+        "file": "clunkyard-sdk-c-wasm-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-c-wasm-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 11397477,
+        "sha256": "daedeb242fa822e22f094a2b4419235728f51e026b28cd5a35b09e7a4e6e6878",
         "expandedBytes": 71552076
       },
       "rebuildBindings": [],
@@ -2203,30 +2202,30 @@
         ]
       },
       "starter": {
-        "file": "starter-c-wasm-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-c-wasm-v2.1.0-kit.2.tar.gz",
+        "file": "starter-c-wasm-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-c-wasm-v2.1.0-kit.3.tar.gz",
         "bytes": 4885,
         "sha256": "36fc89babe5788c0e1a223f76e0d105716d3360f171c3c6db0e8c7bb8afcdd50",
         "expandedBytes": 1048576
       }
     },
     "rust-wasm": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "rust-wasm",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-rust-wasm-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-rust-wasm-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 11397463,
-        "sha256": "b37fc8702605bd738bc3065e0bc807014615915817a3e6b7bf5f88a53a04083b",
+        "file": "clunkyard-sdk-rust-wasm-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-rust-wasm-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 11397477,
+        "sha256": "daedeb242fa822e22f094a2b4419235728f51e026b28cd5a35b09e7a4e6e6878",
         "expandedBytes": 71552076
       },
       "rebuildBindings": [],
@@ -2240,30 +2239,30 @@
         ]
       },
       "starter": {
-        "file": "starter-rust-wasm-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-rust-wasm-v2.1.0-kit.2.tar.gz",
+        "file": "starter-rust-wasm-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-rust-wasm-v2.1.0-kit.3.tar.gz",
         "bytes": 14520,
         "sha256": "09f0afa6966b40ad9e018895bf3ae7836bb2ecc7396a61c31c85811d2b9c6d9a",
         "expandedBytes": 1048576
       }
     },
     "zig-wasm": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "zig-wasm",
       "portable": false,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-zig-wasm-linux-x64-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-zig-wasm-linux-x64-v2.1.0-kit.2.tar.gz",
-        "bytes": 11397463,
-        "sha256": "b37fc8702605bd738bc3065e0bc807014615915817a3e6b7bf5f88a53a04083b",
+        "file": "clunkyard-sdk-zig-wasm-linux-x64-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-zig-wasm-linux-x64-v2.1.0-kit.3.tar.gz",
+        "bytes": 11397477,
+        "sha256": "daedeb242fa822e22f094a2b4419235728f51e026b28cd5a35b09e7a4e6e6878",
         "expandedBytes": 71552076
       },
       "rebuildBindings": [],
@@ -2277,28 +2276,28 @@
         ]
       },
       "starter": {
-        "file": "starter-zig-wasm-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-zig-wasm-v2.1.0-kit.2.tar.gz",
+        "file": "starter-zig-wasm-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-zig-wasm-v2.1.0-kit.3.tar.gz",
         "bytes": 13050,
         "sha256": "67abbc1c5664f7812d8c016281c86087a508a1ee2a94bb927504c24625ed64cc",
         "expandedBytes": 1048576
       }
     },
     "vane": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "vane",
       "portable": true,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-vane-portable-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-vane-portable-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-vane-portable-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-vane-portable-v2.1.0-kit.3.tar.gz",
         "bytes": 88,
         "sha256": "1cfbcdc41cb6079b3157d4057abb8590415f283551d6776d7c30f5815a2aad22",
         "expandedBytes": 1048576
@@ -2309,28 +2308,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-vane-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-vane-v2.1.0-kit.2.tar.gz",
+        "file": "starter-vane-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-vane-v2.1.0-kit.3.tar.gz",
         "bytes": 2541,
         "sha256": "32b7ff2796b9e8db1fa4dda89440f11dee4960b55b9c4479cf3bf0d73f95bd93",
         "expandedBytes": 1048576
       }
     },
     "cadence": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "cadence",
       "portable": true,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-cadence-portable-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-cadence-portable-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-cadence-portable-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-cadence-portable-v2.1.0-kit.3.tar.gz",
         "bytes": 88,
         "sha256": "1cfbcdc41cb6079b3157d4057abb8590415f283551d6776d7c30f5815a2aad22",
         "expandedBytes": 1048576
@@ -2341,28 +2340,28 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-cadence-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-cadence-v2.1.0-kit.2.tar.gz",
+        "file": "starter-cadence-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-cadence-v2.1.0-kit.3.tar.gz",
         "bytes": 2835,
         "sha256": "d7ef3ede6f4e7bc21567fbe2e4b78eb8226aca2c2d9654467348ecbf3d8179cd",
         "expandedBytes": 1048576
       }
     },
     "glyph": {
-      "version": "v2.1.0-kit.2",
+      "version": "v2.1.0-kit.3",
       "sdkVersion": "2.1.0",
       "language": "glyph",
       "portable": true,
       "engine": {
-        "file": "clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-engine-v2.1.0-kit.2.tar.gz",
-        "bytes": 6453473,
-        "sha256": "fa819fee6235d807a6dd716c2403ab34555ef99258867b762243e112a540df1c",
-        "expandedBytes": 20899032
+        "file": "clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-engine-v2.1.0-kit.3.tar.gz",
+        "bytes": 6440799,
+        "sha256": "efd667113be4e4ffbfcfbf8dfceebb13d4e4296ba1676c4c0cc3617dcfbfc379",
+        "expandedBytes": 20822574
       },
       "sdk": {
-        "file": "clunkyard-sdk-glyph-portable-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-sdk-glyph-portable-v2.1.0-kit.2.tar.gz",
+        "file": "clunkyard-sdk-glyph-portable-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-sdk-glyph-portable-v2.1.0-kit.3.tar.gz",
         "bytes": 88,
         "sha256": "1cfbcdc41cb6079b3157d4057abb8590415f283551d6776d7c30f5815a2aad22",
         "expandedBytes": 1048576
@@ -2373,8 +2372,8 @@
       ],
       "requirements": {},
       "starter": {
-        "file": "starter-glyph-v2.1.0-kit.2.tar.gz",
-        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/starter-glyph-v2.1.0-kit.2.tar.gz",
+        "file": "starter-glyph-v2.1.0-kit.3.tar.gz",
+        "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/starter-glyph-v2.1.0-kit.3.tar.gz",
         "bytes": 2700,
         "sha256": "f43ef22a78ef627ad7bb7b581d51112c3eb8f2e557fa16df98ff2c59e4c72e2d",
         "expandedBytes": 1048576
@@ -2382,8 +2381,8 @@
     }
   },
   "notices": {
-    "file": "clunkyard-core-notices-v2.1.0-kit.2.tar.gz",
-    "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.2/clunkyard-core-notices-v2.1.0-kit.2.tar.gz",
+    "file": "clunkyard-core-notices-v2.1.0-kit.3.tar.gz",
+    "url": "https://github.com/clunkyard/game-kit/releases/download/v2.1.0-kit.3/clunkyard-core-notices-v2.1.0-kit.3.tar.gz",
     "bytes": 19159,
     "sha256": "f34e037e3f71cc0cbb0d72c4ccbd6660cbf1deddebefd5a2f1c048118939c485",
     "expandedBytes": 1048576
