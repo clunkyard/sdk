@@ -64,7 +64,7 @@ try {
   const packageFile=path.join(typescript,'package.json'),metadata=JSON.parse(fs.readFileSync(packageFile));metadata.type='module';fs.writeFileSync(packageFile,JSON.stringify(metadata));
   // The player supplies their own compiler. Install this test's prerequisite
   // explicitly and verify that the CLI prefers a project-local TypeScript.
-  run(process.execPath,[process.env.npm_execpath,'install','--save-dev','--save-exact','typescript@6.0.2','--ignore-scripts','--no-audit','--no-fund'],{cwd:typescript});
+  run(process.execPath,[process.env.npm_execpath,'install','--save-dev','--save-exact','typescript@7.0.2','--ignore-scripts','--no-audit','--no-fund'],{cwd:typescript});
   run(process.execPath,[entry,'doctor','--project',typescript]);
   run(process.execPath,[entry,'match','77','3d','zero-g','--project',typescript]);
   checkNpmSDK(typescript,{generatedLock:false});

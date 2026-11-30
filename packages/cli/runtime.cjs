@@ -268,7 +268,7 @@ async function build({opponent=false}={}) {
   const copied=path.join(cache,'source');fs.rmSync(copied,{recursive:true,force:true});sources(root,copied);
   const target=buildTarget(m);
   if(target!==hostedTarget(m))console.log(`Hosted builds compile ${m.name} to WebAssembly; this platform's SDK has no WebAssembly host, so it builds natively here.`);
-  const action=npmSDK&&m.language==='typescript'?[...typescriptCompiler(),'--ignoreConfig','--ignoreDeprecations','6.0','--target','ES2022','--module','commonjs','--rootDir',copied,'--outDir',out,path.join(copied,m.entry)]:worker(copied).command(target,path.join(copied,m.entry),out,m);
+  const action=npmSDK&&m.language==='typescript'?[...typescriptCompiler(),'--ignoreConfig','--target','ES2022','--module','commonjs','--rootDir',copied,'--outDir',out,path.join(copied,m.entry)]:worker(copied).command(target,path.join(copied,m.entry),out,m);
   if(action){const steps=Array.isArray(action[0])?action:[action];for(const step of steps){const args=step.map(rewrite);if(target==='c')args[0]=cCompiler(false);if(target==='cpp')args[0]=cCompiler(true);run(args[0],args.slice(1),{cwd:copied});}}
   const runtimeSource=path.join(out,'source');fs.rmSync(runtimeSource,{recursive:true,force:true});sources(copied,runtimeSource);
   if(m.language==='typescript')fs.writeFileSync(path.join(out,'package.json'),'{"type":"commonjs"}\n');

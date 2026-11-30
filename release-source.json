@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "sourceCommit": "34a6730d4d28bf94e933664c9d629dbd5d4ea6fe",
+  "sourceCommit": "76e3ed9ced827a52ff5de0af39cc4f38707a1ee7",
   "sourceDirty": false,
   "playerDerivation": {
     "packages": [
@@ -13,8 +13,8 @@
       {
         "name": "@clunkyard/cli",
         "canonicalVersion": "2.3.0",
-        "version": "2.3.1",
-        "contentSHA256": "8c423276297c056fb9ff346b43beac010e47d542bf43a6d930a5e82af5604d5b"
+        "version": "2.3.2",
+        "contentSHA256": "2d2a9e04f5ae19c2d431d04efc384410ac18d9e0e3cbccb132d7ff79dcfa75ab"
       }
     ],
     "catalogueSHA256": "b29f6de912054af8541b421bba50c7e31b57401559c369d082fa1407c2a3f8ed"
@@ -66,13 +66,13 @@
     },
     {
       "path": "package-lock.json",
-      "bytes": 1217,
-      "sha256": "e4dd43e35432d4622a43aae061d435961aff6598ad04e79c10025a58fc10e961"
+      "bytes": 10646,
+      "sha256": "2a9c8a308e91e50805a34a3710f03b3e12e6bd298064987a56fb28592ad5314c"
     },
     {
       "path": "package.json",
       "bytes": 269,
-      "sha256": "37e917fff3d8b22ea492b13884e7dadf99c5038c931b1fc37bfe6d7decc16930"
+      "sha256": "30561c36433f2bbb64afbb49d7294d5be4cf6e7cc950b9336f8488ee31ae4efc"
     },
     {
       "path": "packages/cli/archive.cjs",
@@ -112,7 +112,7 @@
     {
       "path": "packages/cli/package.json",
       "bytes": 835,
-      "sha256": "e12c1b4dd575a6a3c6e516d2e1380a845c0c467cf423646536d77d86bedb19e4"
+      "sha256": "d984ff2cea3913ff9034e76b3c4f530413edbda897c26f78c5892ca179753cfc"
     },
     {
       "path": "packages/cli/project.cjs",
@@ -131,8 +131,8 @@
     },
     {
       "path": "packages/cli/runtime.cjs",
-      "bytes": 50792,
-      "sha256": "eb1dbc1690928b78bb1324070f60ad4dd8277d02b77ee6fe8a36fa2acf191c28"
+      "bytes": 50763,
+      "sha256": "08e5b5f4b3a9c2fcb2c28a800a58db80be7bc92fa7e080cfa6541b7c611a9e07"
     },
     {
       "path": "packages/cli/sign-in.cjs",
@@ -606,8 +606,8 @@
     },
     {
       "path": "scripts/qualify.cjs",
-      "bytes": 1796,
-      "sha256": "7f9d8dfe33af7af903ef027ccfe93d80e651e656c835fbcd9594d4044f23e044"
+      "bytes": 1836,
+      "sha256": "7ce123e5c86c6d7fc25ca1ae485a5f80c6f3785afd4a223032cf4ed5fa869311"
     },
     {
       "path": "scripts/sdk/probe-stdio.cjs",
@@ -637,7 +637,7 @@
     {
       "path": "scripts/smoke-cli.cjs",
       "bytes": 6608,
-      "sha256": "50ffdf68299339508eeee779584be6fe00639354576ceb79dc7348b997884002"
+      "sha256": "10586489671f2443d62597c97d6bd5bde88404699c528e2a15da476f3eb13678"
     },
     {
       "path": "scripts/smoke-connect.cjs",
@@ -726,8 +726,8 @@
     },
     {
       "path": "sdk/bindings/python/README.md",
-      "bytes": 2306,
-      "sha256": "88204d16b39f79e18725cb7178afc9eacec8160bb15585739f3e438f26341aab"
+      "bytes": 2146,
+      "sha256": "80859c531cb57fa8f2165f1c9ccec6b3a0ff090b6f1bb230a3e3b84a4e7c27b2"
     },
     {
       "path": "sdk/bindings/python/test_conformance.py",
